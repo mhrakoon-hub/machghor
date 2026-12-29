@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>মাছঘর — তাজা মাছের ঠিকানা</title>
+<title>মাছঘর — তাজা মাছের অনলাইন বাজার</title>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#0077b6">
 <link rel="apple-touch-icon" href="icon.svg">
@@ -14,65 +14,93 @@
   body { font-family: 'Segoe UI', 'Noto Sans Bengali', Tahoma, sans-serif; line-height: 1.6; color: #1a1a1a; background: #f0f9ff; }
   a { text-decoration: none; color: inherit; }
   img { max-width: 100%; display: block; object-fit: cover; }
+
+  /* Navbar */
   nav { background: #fff; box-shadow: 0 2px 12px rgba(0,119,182,0.1); position: sticky; top: 0; z-index: 1000; }
   .nav-container { max-width: 1200px; margin: 0 auto; padding: 0.9rem 1.5rem; display: flex; justify-content: space-between; align-items: center; }
   .logo { font-size: 1.6rem; font-weight: 800; color: #0077b6; }
   .nav-links { display: flex; gap: 1.8rem; list-style: none; }
   .nav-links a { font-weight: 600; color: #334155; font-size: 0.98rem; }
   .menu-toggle { display: none; font-size: 1.7rem; background: none; border: none; color: #0077b6; }
-  .hero { position: relative; min-height: 80vh; display: flex; align-items: center; justify-content: center; text-align: center; color: #fff; padding: 3rem 1.5rem; background: linear-gradient(135deg, rgba(0,119,182,0.88), rgba(3,4,94,0.9)), url('https://images.unsplash.com/photo-1544943910-4c1dc44aab44?w=1600&q=80') center/cover; }
-  .hero-content { max-width: 780px; }
+  .cart-btn { background: #0077b6; color: #fff; border: none; padding: 0.5rem 1rem; border-radius: 50px; font-weight: 700; cursor: pointer; font-family: inherit; }
+
+  /* Hero */
+  .hero { position: relative; min-height: 70vh; display: flex; align-items: center; justify-content: center; text-align: center; color: #fff; padding: 3rem 1.5rem; background: linear-gradient(135deg, rgba(0,119,182,0.88), rgba(3,4,94,0.9)), url('https://images.unsplash.com/photo-1544943910-4c1dc44aab44?w=1600&q=80') center/cover; }
   .hero h1 { font-size: clamp(1.9rem, 5vw, 3rem); font-weight: 800; margin-bottom: 1rem; }
   .hero p { font-size: clamp(1rem, 2.2vw, 1.2rem); margin-bottom: 2rem; }
   .hero-buttons { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
-  .btn { display: inline-block; padding: 0.9rem 2rem; border-radius: 50px; font-weight: 700; border: 2px solid transparent; }
+  .btn { display: inline-block; padding: 0.9rem 2rem; border-radius: 50px; font-weight: 700; border: 2px solid transparent; cursor: pointer; }
   .btn-primary { background: #25d366; color: #fff; }
   .btn-outline { background: transparent; color: #fff; border-color: #fff; }
+
+  /* Sections */
   section { padding: 4rem 1.5rem; }
   .container { max-width: 1200px; margin: 0 auto; }
   .section-title { text-align: center; font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 800; color: #023e8a; margin-bottom: 0.5rem; }
   .section-subtitle { text-align: center; color: #64748b; margin-bottom: 2.5rem; }
-  .features-grid, .fish-grid, .gallery-grid, .reviews-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.5rem; }
-  .feature-card, .review-card { background: #fff; padding: 1.8rem; border-radius: 16px; text-align: center; box-shadow: 0 4px 18px rgba(0,119,182,0.08); border-top: 4px solid #00b4d8; }
-  .feature-icon { font-size: 2.6rem; margin-bottom: 0.6rem; }
-  .feature-card h3 { color: #023e8a; margin-bottom: 0.4rem; }
-  .fish-section, .gallery-section { background: #fff; }
-  .fish-card { background: #e0f2fe; border-radius: 16px; padding: 1.5rem; text-align: center; border: 2px solid #bae6fd; }
-  .fish-emoji { font-size: 3rem; display: block; margin-bottom: 0.5rem; }
-  .fish-price { color: #0077b6; font-weight: 800; margin: 0.3rem 0; }
-  .fish-desc { color: #64748b; font-size: 0.88rem; }
-  .fish-tag { display: inline-block; background: #00b4d8; color: #fff; font-size: 0.72rem; padding: 0.2rem 0.6rem; border-radius: 20px; margin-top: 0.5rem; }
-  .gallery-item { border-radius: 14px; overflow: hidden; height: 220px; }
-  .gallery-item img { width: 100%; height: 100%; }
-  .review-stars { color: #fbbf24; margin-bottom: 0.5rem; }
-  .review-author { font-weight: 700; color: #023e8a; margin-top: 0.8rem; }
-  .contact-section { background: linear-gradient(135deg, #0077b6, #023e8a); color: #fff; }
-  .contact-section .section-title { color: #fff; }
-  .contact-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 1000px; margin: 0 auto; }
-  .contact-info { background: rgba(255,255,255,0.12); padding: 2rem; border-radius: 16px; }
-  .contact-info p { margin-bottom: 1rem; }
-  .order-form { background: #fff; padding: 2rem; border-radius: 16px; color: #1a1a1a; }
-  .order-form h3 { color: #023e8a; margin-bottom: 1rem; }
-  .form-group { margin-bottom: 1rem; }
-  .form-group label { display: block; font-weight: 600; margin-bottom: 0.3rem; font-size: 0.92rem; }
-  .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 0.75rem; border: 1.5px solid #cbd5e1; border-radius: 10px; font-size: 1rem; font-family: inherit; }
-  .form-submit { width: 100%; background: #25d366; color: #fff; padding: 0.95rem; border: none; border-radius: 10px; font-size: 1.05rem; font-weight: 700; }
+
+  /* Category */
+  .cat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; }
+  .cat-card { background: #fff; padding: 1.5rem; border-radius: 16px; text-align: center; box-shadow: 0 4px 14px rgba(0,119,182,0.08); cursor: pointer; border: 2px solid transparent; transition: 0.3s; }
+  .cat-card:hover, .cat-card.active { border-color: #00b4d8; background: #e0f2fe; }
+  .cat-icon { font-size: 2.5rem; display: block; margin-bottom: 0.5rem; }
+  .cat-card h3 { font-size: 1rem; color: #023e8a; }
+
+  /* Products */
+  .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+  .product-card { background: #fff; border-radius: 16px; padding: 1.2rem; text-align: center; box-shadow: 0 4px 16px rgba(0,119,182,0.08); position: relative; }
+  .product-emoji { font-size: 3rem; display: block; margin-bottom: 0.5rem; }
+  .product-card h3 { color: #023e8a; font-size: 1.1rem; margin-bottom: 0.2rem; }
+  .product-desc { color: #64748b; font-size: 0.85rem; margin-bottom: 0.4rem; }
+  .product-price { color: #0077b6; font-weight: 800; font-size: 1.05rem; margin-bottom: 0.6rem; }
+  .old-price { text-decoration: line-through; color: #94a3b8; font-size: 0.85rem; margin-left: 0.3rem; }
+  .badge { position: absolute; top: 10px; left: 10px; background: #00b4d8; color: #fff; font-size: 0.7rem; padding: 0.2rem 0.5rem; border-radius: 20px; font-weight: 600; }
+  .badge-sale { background: #ef4444; }
+  .add-cart-btn { width: 100%; background: #0077b6; color: #fff; border: none; padding: 0.6rem; border-radius: 10px; font-weight: 700; cursor: pointer; font-family: inherit; margin-top: 0.5rem; }
+  .add-cart-btn:hover { background: #023e8a; }
+
+  /* Cart Sidebar */
+  .cart-sidebar { position: fixed; top: 0; right: -400px; width: 350px; max-width: 90vw; height: 100vh; background: #fff; box-shadow: -4px 0 20px rgba(0,0,0,0.15); z-index: 2000; transition: right 0.3s; padding: 1.5rem; display: flex; flex-direction: column; }
+  .cart-sidebar.open { right: 0; }
+  .cart-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; border-bottom: 2px solid #e2e8f0; padding-bottom: 0.8rem; }
+  .cart-header h2 { color: #023e8a; font-size: 1.3rem; }
+  .close-cart { background: none; border: none; font-size: 1.8rem; cursor: pointer; color: #64748b; }
+  .cart-items { flex: 1; overflow-y: auto; }
+  .cart-item { display: flex; justify-content: space-between; align-items: center; padding: 0.8rem 0; border-bottom: 1px solid #f1f5f9; }
+  .cart-item-info { flex: 1; }
+  .cart-item-info h4 { font-size: 0.95rem; color: #1e293b; }
+  .cart-item-info p { font-size: 0.85rem; color: #64748b; }
+  .qty-control { display: flex; align-items: center; gap: 0.4rem; }
+  .qty-control button { background: #e0f2fe; border: none; width: 28px; height: 28px; border-radius: 6px; font-weight: 700; cursor: pointer; color: #0077b6; }
+  .cart-footer { border-top: 2px solid #e2e8f0; padding-top: 1rem; margin-top: 1rem; }
+  .cart-total { display: flex; justify-content: space-between; font-weight: 800; font-size: 1.1rem; color: #023e8a; margin-bottom: 1rem; }
+  .checkout-btn { width: 100%; background: #25d366; color: #fff; border: none; padding: 0.9rem; border-radius: 10px; font-weight: 700; font-size: 1rem; cursor: pointer; font-family: inherit; }
+  .empty-cart { text-align: center; color: #94a3b8; padding: 2rem 0; }
+
+  /* Testimonials */
+  .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+  .testimonial { background: #fff; padding: 1.8rem; border-radius: 16px; box-shadow: 0 4px 16px rgba(0,119,182,0.08); border-left: 4px solid #00b4d8; }
+  .testimonial p { font-style: italic; color: #475569; margin-bottom: 0.8rem; }
+  .testimonial-author { font-weight: 700; color: #023e8a; }
+
+  /* Footer */
   footer { background: #03045e; color: #cbd5e1; padding: 2.5rem 1.5rem; text-align: center; }
+  footer a { color: #90e0ef; }
+
+  /* Floating Buttons */
   .whatsapp-float { position: fixed; bottom: 25px; right: 20px; background: #25d366; color: #fff; width: 58px; height: 58px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; box-shadow: 0 6px 20px rgba(37,211,102,0.5); z-index: 999; }
-  #installBtn { position: fixed; bottom: 95px; right: 20px; background: #023e8a; color: #fff; border: none; padding: 12px 20px; border-radius: 50px; font-weight: 700; box-shadow: 0 6px 20px rgba(0,0,0,0.3); z-index: 998; font-family: inherit; }
-  #offlineBanner { display: none; position: fixed; top: 0; left: 0; right: 0; background: #f59e0b; color: #fff; text-align: center; padding: 0.4rem; font-weight: 600; z-index: 9999; }
-  #offlineBanner.show { display: block; }
+  #installBtn { position: fixed; bottom: 95px; right: 20px; background: #023e8a; color: #fff; border: none; padding: 12px 20px; border-radius: 50px; font-weight: 700; box-shadow: 0 6px 20px rgba(0,0,0,0.3); z-index: 998; font-family: inherit; cursor: pointer; }
+
+  /* Responsive */
   @media (max-width: 820px) {
     .menu-toggle { display: block; }
-    .nav-links { position: absolute; top: 100%; left: 0; right: 0; background: #fff; flex-direction: column; padding: 0; max-height: 0; overflow: hidden; }
+    .nav-links { position: absolute; top: 100%; left: 0; right: 0; background: #fff; flex-direction: column; padding: 0; max-height: 0; overflow: hidden; transition: max-height 0.3s; }
     .nav-links.active { max-height: 400px; padding: 1rem 1.5rem; }
     .nav-links li { padding: 0.6rem 0; border-bottom: 1px solid #e2e8f0; }
-    .contact-wrapper { grid-template-columns: 1fr; }
   }
 </style>
 </head>
 <body>
-<div id="offlineBanner">📴 অফলাইনে আছেন — নতুন অর্ডারে ইন্টারনেট লাগবে</div>
 
 <nav>
   <div class="nav-container">
@@ -80,162 +108,200 @@
     <button class="menu-toggle" id="menuToggle">☰</button>
     <ul class="nav-links" id="navLinks">
       <li><a href="#home">হোম</a></li>
-      <li><a href="#fish">মাছের দাম</a></li>
-      <li><a href="#contact">অর্ডার করুন</a></li>
+      <li><a href="#categories">ক্যাটাগরি</a></li>
+      <li><a href="#products">পণ্য</a></li>
+      <li><a href="#reviews">রিভিউ</a></li>
     </ul>
+    <button class="cart-btn" id="cartBtn">🛒 কার্ট (<span id="cartCount">0</span>)</button>
   </div>
 </nav>
 
 <section class="hero" id="home">
-  <div class="hero-content">
+  <div>
     <h1>সরাসরি সাগর, নদী ও পুকুর থেকে তাজা মাছ 🐟</h1>
     <p>রুই, কাতলা, ইলিশ, তেলাপিয়া, চিংড়িসহ সব মাছ — ১০০% তাজা ও সাশ্রয়ী দামে ঘরে ডেলিভারি।</p>
     <div class="hero-buttons">
-      <a href="#fish" class="btn btn-outline">দাম দেখুন</a>
+      <a href="#products" class="btn btn-outline">পণ্য দেখুন</a>
       <a href="https://wa.me/8801785921199" class="btn btn-primary" target="_blank">📱 WhatsApp অর্ডার</a>
     </div>
   </div>
 </section>
 
-<section>
+<section id="categories">
   <div class="container">
-    <h2 class="section-title">কেন মাছঘর?</h2>
-    <p class="section-subtitle">আমাদের বিশেষত্ব</p>
-    <div class="features-grid">
-      <div class="feature-card"><div class="feature-icon">🎣</div><h3>সরাসরি সাগর, নদী ও পুকুর থেকে</h3><p>মধ্যস্বত্বভোগী ছাড়াই তাজা মাছ।</p></div>
-      <div class="feature-card"><div class="feature-icon">❄️</div><h3>১০০% তাজা</h3><p>ঠান্ডা বক্সে দ্রুত ডেলিভারি।</p></div>
-      <div class="feature-card"><div class="feature-icon">🛵</div><h3>ফ্রি ডেলিভারি</h3><p>৫০০৳+ অর্ডারে ফ্রি ডেলিভারি।</p></div>
-      <div class="feature-card"><div class="feature-icon">💰</div><h3>সেরা দাম</h3><p>বাজারের চেয়ে কম বা সমান দাম।</p></div>
+    <h2 class="section-title">ক্যাটাগরি</h2>
+    <p class="section-subtitle">আপনার পছন্দের মাছ বেছে নিন</p>
+    <div class="cat-grid">
+      <div class="cat-card active" data-cat="all"><span class="cat-icon">🐟</span><h3>সব মাছ</h3></div>
+      <div class="cat-card" data-cat="freshwater"><span class="cat-icon">🐠</span><h3>মিঠা পানির মাছ</h3></div>
+      <div class="cat-card" data-cat="seafood"><span class="cat-icon">🦐</span><h3>সামুদ্রিক মাছ</h3></div>
+      <div class="cat-card" data-cat="pond"><span class="cat-icon">🐟</span><h3>পুকুরের মাছ</h3></div>
     </div>
   </div>
 </section>
 
-<section class="fish-section" id="fish">
+<section id="products" style="background:#fff;">
   <div class="container">
-    <h2 class="section-title">মাছের তালিকা ও দাম</h2>
+    <h2 class="section-title">আমাদের পণ্য</h2>
     <p class="section-subtitle">দাম প্রতিদিন পরিবর্তন হতে পারে</p>
-    <div class="fish-grid">
-      <div class="fish-card"><span class="fish-emoji">🐟</span><h3>রুই মাছ</h3><div class="fish-price">৳ ৩৫০ / কেজি</div><p class="fish-desc">বড় সাইজের তাজা রুই</p><span class="fish-tag">জনপ্রিয়</span></div>
-      <div class="fish-card"><span class="fish-emoji">🐠</span><h3>কাতলা মাছ</h3><div class="fish-price">৳ ৪০০ / কেজি</div><p class="fish-desc">মোটা ও তাজা কাতলা</p></div>
-      <div class="fish-card"><span class="fish-emoji">🐡</span><h3>ইলিশ মাছ</h3><div class="fish-price">৳ ১৪০০ / কেজি</div><p class="fish-desc">খাঁটি ইলিশ</p><span class="fish-tag">প্রিমিয়াম</span></div>
-      <div class="fish-card"><span class="fish-emoji">🐟</span><h3>তেলাপিয়া</h3><div class="fish-price">৳ ২২০ / কেজি</div><p class="fish-desc">পরিবারের জন্য পারফেক্ট</p></div>
-      <div class="fish-card"><span class="fish-emoji">🐠</span><h3>পাঙাশ মাছ</h3><div class="fish-price">৳ ১৮০ / কেজি</div><p class="fish-desc">সস্তা ও সুস্বাদু</p></div>
-      <div class="fish-card"><span class="fish-emoji">🦐</span><h3>চিংড়ি মাছ</h3><div class="fish-price">৳ ৭৫০ / কেজি</div><p class="fish-desc">বড় বাগদা চিংড়ি</p><span class="fish-tag">বিশেষ</span></div>
-    </div>
+    <div class="product-grid" id="productGrid"></div>
   </div>
 </section>
 
-<section class="gallery-section">
+<section id="reviews">
   <div class="container">
-    <h2 class="section-title">গ্যালারি</h2>
-    <p class="section-subtitle">তাজা মাছের ছবি</p>
-    <div class="gallery-grid">
-      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1544943910-4c1dc44aab44?w=600&q=80" alt="মাছ"></div>
-      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1524704654690-b56c05c78a00?w=600&q=80" alt="বাজার"></div>
-      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=600&q=80" alt="সামুদ্রিক মাছ"></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <h2 class="section-title">ক্রেতাদের মতামত</h2>
-    <div class="reviews-grid">
-      <div class="review-card"><div class="review-stars">⭐⭐⭐⭐⭐</div><p>"মাছ একদম তাজা ছিল, ডেলিভারিও দ্রুত!"</p><div class="review-author">— রহিমা বেগম</div></div>
-      <div class="review-card"><div class="review-stars">⭐⭐⭐⭐⭐</div><p>"ইলিশের মান অসাধারণ। আবার অর্ডার করব।"</p><div class="review-author">— কামাল হোসেন</div></div>
-    </div>
-  </div>
-</section>
-
-<section class="contact-section" id="contact">
-  <div class="container">
-    <h2 class="section-title">অর্ডার করুন</h2>
-    <p class="section-subtitle">ফর্ম পূরণ করুন — WhatsApp-এ যোগাযোগ করব</p>
-    <div class="contact-wrapper">
-      <div class="contact-info">
-        <h3>যোগাযোগ</h3>
-        <p>📍 বরগুনা মাছ বাজার, বরিশাল</p>
-        <p>📞 +8801785921199</p>
-        <p>🕒 সকাল ৮টা - রাত ৯টা</p>
-      </div>
-      <form class="order-form" id="orderForm">
-        <h3>মাছ অর্ডার ফর্ম</h3>
-        <div class="form-group"><label>আপনার নাম *</label><input type="text" id="cname" required></div>
-        <div class="form-group"><label>মোবাইল *</label><input type="tel" id="cphone" required></div>
-        <div class="form-group"><label>ঠিকানা *</label><input type="text" id="caddress" required></div>
-        <div class="form-group">
-          <label>কোন মাছ? *</label>
-          <select id="cfish" required>
-            <option value="">-- নির্বাচন করুন --</option>
-            <option>রুই মাছ - ৩৫০৳/কেজি</option>
-            <option>কাতলা মাছ - ৪০০৳/কেজি</option>
-            <option>ইলিশ মাছ - ১৪০০৳/কেজি</option>
-            <option>তেলাপিয়া - ২২০৳/কেজি</option>
-            <option>পাঙাশ মাছ - ১৮০৳/কেজি</option>
-            <option>চিংড়ি মাছ - ৭৫০৳/কেজি</option>
-          </select>
-        </div>
-        <div class="form-group"><label>পরিমাণ (কেজি) *</label><input type="number" id="cqty" required min="1"></div>
-        <div class="form-group"><label>নোট</label><textarea id="cnote"></textarea></div>
-        <button type="submit" class="form-submit">📱 WhatsApp-এ অর্ডার পাঠান</button>
-      </form>
+    <h2 class="section-title">কাস্টমার রিভিউ</h2>
+    <p class="section-subtitle">যারা আমাদের উপর আস্থা রেখেছেন</p>
+    <div class="testimonial-grid">
+      <div class="testimonial"><p>"মাছ একদম তাজা ছিল, ডেলিভারিও দ্রুত!"</p><div class="testimonial-author">— রহিমা বেগম, বরিশাল</div></div>
+      <div class="testimonial"><p>"ইলিশের মান অসাধারণ। আবার অর্ডার করব।"</p><div class="testimonial-author">— কামাল হোসেন, বরগুনা</div></div>
+      <div class="testimonial"><p>"WhatsApp-এ অর্ডার করলাম, ২ ঘণ্টার মধ্যে মাছ ঘরে।"</p><div class="testimonial-author">— সালমা আক্তার, ঢাকা</div></div>
     </div>
   </div>
 </section>
 
 <footer>
-  <p>© 2025 মাছঘর — বরগুনা মাছ বাজার, বরিশাল 🐟</p>
+  <p>© 2025 মাছঘর — সরাসরি সাগর, নদী ও পুকুর থেকে তাজা মাছ 🐟</p>
+  <p style="margin-top:0.5rem;">📍 বরগুনা মাছ বাজার, বরিশাল | 📞 +8801785921199</p>
 </footer>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <h2>🛒 আপনার কার্ট</h2>
+    <button class="close-cart" id="closeCart">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="cart-total"><span>মোট:</span><span id="cartTotal">৳ 0</span></div>
+    <button class="checkout-btn" id="checkoutBtn">📱 WhatsApp-এ অর্ডার পাঠান</button>
+  </div>
+</div>
 
 <a href="https://wa.me/8801785921199" class="whatsapp-float" target="_blank">💬</a>
 
 <script>
-  const menuToggle = document.getElementById('menuToggle');
-  const navLinks = document.getElementById('navLinks');
-  menuToggle.addEventListener('click', () => navLinks.classList.toggle('active'));
+  // ===== পণ্যের ডেটা =====
+  const products = [
+    { id: 1, name: 'রুই মাছ', emoji: '🐟', price: 350, oldPrice: 400, desc: 'বড় সাইজের তাজা রুই', cat: 'freshwater', badge: 'Best Seller' },
+    { id: 2, name: 'কাতলা মাছ', emoji: '🐠', price: 400, desc: 'মোটা ও তাজা কাতলা', cat: 'freshwater' },
+    { id: 3, name: 'ইলিশ মাছ', emoji: '🐡', price: 1400, oldPrice: 1600, desc: 'খাঁটি ইলিশ', cat: 'seafood', badge: 'Sale' },
+    { id: 4, name: 'তেলাপিয়া', emoji: '🐟', price: 220, desc: 'পরিবারের জন্য পারফেক্ট', cat: 'pond' },
+    { id: 5, name: 'পাঙাশ মাছ', emoji: '🐠', price: 180, desc: 'সস্তা ও সুস্বাদু', cat: 'pond' },
+    { id: 6, name: 'চিংড়ি মাছ', emoji: '🦐', price: 750, oldPrice: 850, desc: 'বড় বাগদা চিংড়ি', cat: 'seafood', badge: 'Sale' },
+    { id: 7, name: 'শিং মাছ', emoji: '🐟', price: 450, desc: 'রোগীর পথ্য হিসেবে জনপ্রিয়', cat: 'freshwater' },
+    { id: 8, name: 'কৈ মাছ', emoji: '🐠', price: 380, desc: 'বাচ্চাদের জন্য উপযোগী', cat: 'pond' },
+  ];
 
-  const orderForm = document.getElementById('orderForm');
-  const MY_WHATSAPP = '8801785921199';
-  orderForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const name = document.getElementById('cname').value;
-    const phone = document.getElementById('cphone').value;
-    const address = document.getElementById('caddress').value;
-    const fish = document.getElementById('cfish').value;
-    const qty = document.getElementById('cqty').value;
-    const note = document.getElementById('cnote').value;
-    const msg = `🐟 নতুন অর্ডার\n👤 ${name}\n📞 ${phone}\n🏠 ${address}\n🐠 ${fish}\n⚖️ ${qty} কেজি\n📝 ${note || 'নেই'}`;
-    window.open(`https://wa.me/${MY_WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank');
-  });
+  // ===== কার্ট =====
+  let cart = JSON.parse(localStorage.getItem('machghorCart')) || [];
+  let activeCategory = 'all';
 
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => navigator.serviceWorker.register('service-worker.js').catch(console.log));
+  function saveCart() { localStorage.setItem('machghorCart', JSON.stringify(cart)); }
+  function updateCartUI() {
+    const count = cart.reduce((s, i) => s + i.qty, 0);
+    document.getElementById('cartCount').textContent = count;
+    const cartItems = document.getElementById('cartItems');
+    if (cart.length === 0) {
+      cartItems.innerHTML = '<div class="empty-cart">কার্ট খালি છે 🛒</div>';
+      document.getElementById('cartTotal').textContent = '৳ 0';
+      return;
+    }
+    let total = 0;
+    cartItems.innerHTML = cart.map(item => {
+      const prod = products.find(p => p.id === item.id);
+      total += prod.price * item.qty;
+      return `<div class="cart-item">
+        <div class="cart-item-info"><h4>${prod.emoji} ${prod.name}</h4><p>৳ ${prod.price} × ${item.qty} = ৳ ${prod.price * item.qty}</p></div>
+        <div class="qty-control">
+          <button onclick="changeQty(${item.id}, -1)">−</button>
+          <span>${item.qty}</span>
+          <button onclick="changeQty(${item.id}, 1)">+</button>
+        </div>
+      </div>`;
+    }).join('');
+    document.getElementById('cartTotal').textContent = '৳ ' + total;
   }
 
+  window.changeQty = (id, delta) => {
+    const item = cart.find(i => i.id === id);
+    if (!item) return;
+    item.qty += delta;
+    if (item.qty <= 0) cart = cart.filter(i => i.id !== id);
+    saveCart(); updateCartUI();
+  };
+
+  window.addToCart = (id) => {
+    const item = cart.find(i => i.id === id);
+    if (item) item.qty += 1;
+    else cart.push({ id, qty: 1 });
+    saveCart(); updateCartUI();
+    document.getElementById('cartSidebar').classList.add('open');
+  };
+
+  // ===== পণ্য রেন্ডার =====
+  function renderProducts() {
+    const grid = document.getElementById('productGrid');
+    const filtered = activeCategory === 'all' ? products : products.filter(p => p.cat === activeCategory);
+    grid.innerHTML = filtered.map(p => `
+      <div class="product-card">
+        ${p.badge ? `<span class="badge ${p.badge === 'Sale' ? 'badge-sale' : ''}">${p.badge}</span>` : ''}
+        <span class="product-emoji">${p.emoji}</span>
+        <h3>${p.name}</h3>
+        <p class="product-desc">${p.desc}</p>
+        <div class="product-price">৳ ${p.price} ${p.oldPrice ? `<span class="old-price">৳ ${p.oldPrice}</span>` : ''}</div>
+        <button class="add-cart-btn" onclick="addToCart(${p.id})">কার্টে যোগ করুন</button>
+      </div>
+    `).join('');
+  }
+
+  // ===== ক্যাটাগরি ক্লিক =====
+  document.querySelectorAll('.cat-card').forEach(card => {
+    card.addEventListener('click', () => {
+      document.querySelectorAll('.cat-card').forEach(c => c.classList.remove('active'));
+      card.classList.add('active');
+      activeCategory = card.dataset.cat;
+      renderProducts();
+    });
+  });
+
+  // ===== কার্ট ওপেন/ক্লোজ =====
+  document.getElementById('cartBtn').onclick = () => document.getElementById('cartSidebar').classList.add('open');
+  document.getElementById('closeCart').onclick = () => document.getElementById('cartSidebar').classList.remove('open');
+
+  // ===== চেকআউট =====
+  document.getElementById('checkoutBtn').onclick = () => {
+    if (cart.length === 0) { alert('কার্ট খালি!'); return; }
+    let msg = '🐟 নতুন অর্ডার (মাছঘর)\n\n';
+    let total = 0;
+    cart.forEach(item => {
+      const prod = products.find(p => p.id === item.id);
+      msg += `• ${prod.name} — ${item.qty} কেজি × ৳${prod.price} = ৳${prod.price * item.qty}\n`;
+      total += prod.price * item.qty;
+    });
+    msg += `\n💰 মোট: ৳ ${total}\n\n📍 ঠিকানা: বরগুনা মাছ বাজার, বরিশাল`;
+    window.open(`https://wa.me/8801785921199?text=${encodeURIComponent(msg)}`, '_blank');
+  };
+
+  // ===== মেনু টগল =====
+  document.getElementById('menuToggle').onclick = () => document.getElementById('navLinks').classList.toggle('active');
+  document.querySelectorAll('.nav-links a').forEach(l => l.onclick = () => document.getElementById('navLinks').classList.remove('active'));
+
+  // ===== PWA =====
+  if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('service-worker.js').catch(console.log));
   let deferredPrompt = null;
   window.addEventListener('beforeinstallprompt', (e) => {
-    e.preventDefault();
-    deferredPrompt = e;
+    e.preventDefault(); deferredPrompt = e;
     if (!document.getElementById('installBtn')) {
-      const btn = document.createElement('button');
-      btn.id = 'installBtn';
-      btn.textContent = '📲 অ্যাপ ইনস্টল করুন';
-      btn.onclick = async () => {
-        if (!deferredPrompt) return;
-        deferredPrompt.prompt();
-        await deferredPrompt.userChoice;
-        deferredPrompt = null;
-        btn.remove();
-      };
+      const btn = document.createElement('button'); btn.id = 'installBtn'; btn.textContent = '📲 অ্যাপ ইনস্টল করুন';
+      btn.onclick = async () => { if (!deferredPrompt) return; deferredPrompt.prompt(); await deferredPrompt.userChoice; deferredPrompt = null; btn.remove(); };
       document.body.appendChild(btn);
     }
   });
 
-  const offlineBanner = document.getElementById('offlineBanner');
-  function updateOnline() { offlineBanner.classList.toggle('show', !navigator.onLine); }
-  window.addEventListener('online', updateOnline);
-  window.addEventListener('offline', updateOnline);
-  updateOnline();
+  // ===== Init =====
+  renderProducts();
+  updateCartUI();
 </script>
 </body>
 </html>
