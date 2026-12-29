@@ -1,0 +1,27 @@
+{
+  "name": "মাছঘর - তাজা মাছের দোকান",
+  "short_name": "মাছঘর",
+  "description": "সরাসরি পুকুর থেকে তাজা মাছ আপনার ঘরে",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f0f9ff",
+  "theme_color": "#0077b6",
+  "lang": "bn",
+  "categories": ["shopping", "food"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
