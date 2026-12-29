@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0077b6"/>
+      <stop offset="100%" stop-color="#023e8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="110" fill="url(#bg)"/>
+  <ellipse cx="240" cy="256" rx="150" ry="90" fill="#caf0f8"/>
+  <polygon points="360,256 440,196 440,316" fill="#90e0ef"/>
+  <circle cx="150" cy="235" r="18" fill="#023e8a"/>
+  <circle cx="155" cy="230" r="6" fill="#fff"/>
+  <path d="M210 220 Q230 256 210 292" stroke="#0077b6" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M260 210 Q282 256 260 302" stroke="#0077b6" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <text x="256" y="460" font-size="52" font-family="sans-serif"
+        text-anchor="middle" fill="#fff" font-weight="bold">মাছঘর</text>
+</svg>
