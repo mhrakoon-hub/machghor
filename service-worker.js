@@ -1,5 +1,5 @@
 // মাছঘর Service Worker — অফলাইন সাপোর্ট + দ্রুত লোডিং
-const CACHE_NAME = 'machghor-v2';
+const CACHE_NAME = 'const CACHE_NAME =const CACHE_NAME = 'machghor-v3';
 const STATIC_ASSETS = [
   './',
   './index.html',
